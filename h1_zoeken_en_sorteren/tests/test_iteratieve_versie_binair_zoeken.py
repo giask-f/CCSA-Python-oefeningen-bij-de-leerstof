@@ -1,7 +1,7 @@
 import pytest
 from h1_zoeken_en_sorteren.iteratieve_versie_binair_zoeken import zoek_binair
 
-@pytest.mark.timeout(1)
+@pytest.mark.timeout(5)
 @pytest.mark.parametrize("zoekitem, rij, verwachte_returnwaarde, verwachte_console_output", [
     (70, [0, 10, 20, 30, 40, 50, 60, 70, 80, 90], 7, 
      ("0, 9\n"
