@@ -2,23 +2,31 @@ class StackList:
 
     class Knoop:
         def __init__(self, data=None, volgende=None):
-            pass
+            self.data = data
+            self.volgende = volgende
 
 
     def __init__(self):
-        pass
+        self.t = None
 
     def is_empty(self):
-        pass
+        return self.t == None
 
     def push(self, data):
-        pass
+        hulp = StackList.Knoop(data, self.t)
+        self.t = hulp
 
     def peek(self):
-        pass
+        if self.is_empty():
+            raise ValueError("Peek op lege stapel")
+        return self.t.data
 
     def pop(self):
-        pass
+        if self.is_empty():
+            raise ValueError("Pop op lege stapel")
+        x = self.peekt.data
+        self.t = self.t.volgende
+        return x
         
 
 
